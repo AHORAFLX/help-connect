@@ -1,0 +1,1642 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../AHORA%20Connect%20-%20Cumplimiento%20VeriFactu/">
+      
+      
+        <link rel="next" href="../AHORA%20Connect%20-%20Uso%20de%20la%20API/">
+      
+      
+      <link rel="icon" href="../../docs_assets/images/ahora.webp">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.14">
+    
+    
+      
+        <title>AHORA Connect - Entorno - AHORA Connect</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/custom-colors.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/base.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/code-highlighting.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/css-class-components.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/404-error.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/components/fh-modal.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/components/fh-copy.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/components/fh-namepropagator.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/components/fh-versions.css">
+    
+      <link rel="stylesheet" href="../../docs_assets/fh-structural/fonts/flags/flags.css">
+    
+      <link rel="stylesheet" href="../../docs_assets/fh-structural/fonts/flexygo/utils.css">
+    
+      <link rel="stylesheet" href="../../docs_assets/fh-structural/fonts/flexygo/flexygo-icons.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ahora-connect-entorno" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden="">
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="AHORA Connect" class="md-header__button md-logo" aria-label="AHORA Connect" data-md-component="logo">
+      
+  <img src="../../docs_assets/images/ahoraconnect.png" alt="logo">
+
+      Docs
+    </a>
+    <fh-versions></fh-versions>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+          </span>
+        </div>
+      </div>
+    </div>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="darkmode" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8m0-1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m5.657-8.157a.75.75 0 0 1 0 1.061l-1.061 1.06a.749.749 0 0 1-1.275-.326.75.75 0 0 1 .215-.734l1.06-1.06a.75.75 0 0 1 1.06 0Zm-9.193 9.193a.75.75 0 0 1 0 1.06l-1.06 1.061a.75.75 0 1 1-1.061-1.06l1.06-1.061a.75.75 0 0 1 1.061 0M8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0M3 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 3 8m13 0a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 16 8m-8 5a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 8 13m3.536-1.464a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.06 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061M2.343 2.343a.75.75 0 0 1 1.061 0l1.06 1.061a.75.75 0 0 1-.018 1.042.75.75 0 0 1-1.042.018l-1.06-1.06a.75.75 0 0 1 0-1.06Z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="fh-sidebar md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="fh-sidebarheader">
+                  <a href="../.." title="AHORA Connect" class="md-header__button md-logo" aria-label="AHORA Connect" data-md-component="logo">
+                    
+  <img src="../../docs_assets/images/ahoraconnect.png" alt="logo">
+
+                    Docs
+                  </a>
+                  <fh-versions></fh-versions>
+                </div>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+    
+    <ul class="md-nav__list" data-md-scrollfix="">
+        
+            
+            
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción a AHORA Connect
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+        
+            
+            
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Alcance Funcional
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Alcance Funcional
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Alcance%20Funcional/AHORA%20Connect%20-%20Alcance%20Funcional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHORA Connect - Alcance Funcional
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Alcance%20Funcional/AHORA%20Connect%20-%20Personalizaciones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHORA Connect - Personalizaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+            
+            
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funcionalidad
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Funcionalidad
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AHORA%20Connect%20-%20Cumplimiento%20VeriFactu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHORA Connect - Cumplimiento VeriFactu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHORA Connect - Entorno
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHORA Connect - Entorno
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Introducción
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-dashboard-principal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Dashboard principal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#21-contadores-de-acceso-rapido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. Contadores de acceso rápido
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-modulo-de-llamadas-agrupadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. Módulo de llamadas agrupadas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#23-modulo-de-errores-recientes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. Módulo de errores recientes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-menu-connect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Menú Connect
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#31-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. API
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-objetos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Objetos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-procesos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Procesos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34-vistas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Vistas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-personalizacion-y-administracion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Personalización y administración
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AHORA%20Connect%20-%20Uso%20de%20la%20API/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHORA Connect - Uso de la API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+            
+            
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalación
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Instalación
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Instalaci%C3%B3n/AHORA%20Connect%20%20-%20Instalaci%C3%B3n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHORA Connect - Instalación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Instalaci%C3%B3n/AHORA%20Connect%20-%20Actualizacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHORA Connect - Actualizacion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+            
+            
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Versiones
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Versiones
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Versiones/AHORA%20Connect%20-%20Novedades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHORA Connect - Novedades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+    </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            <div class="fh-maincontainer">
+              
+                <div class="md-content" data-md-component="content">
+                  <article class="md-content__inner md-typeset">
+                    
+                      
+
+
+
+<h1 id="ahora-connect-entorno">AHORA Connect - Entorno<a class="headerlink" href="#ahora-connect-entorno" title="Permanent link">¶</a></h1>
+<h3 id="1-introduccion">1. Introducción<a class="headerlink" href="#1-introduccion" title="Permanent link">¶</a></h3>
+<p>El entorno de AHORA Connect proporciona una interfaz completa para la gestión, monitorización y personalización de la API que conecta aplicaciones externas con AHORA 5.</p>
+<p>Desde este entorno, los administradores pueden controlar la actividad de la API , configurar nuevos objetos y procesos , y consultar estadísticas y errores en tiempo real, todo ello desde una única vista centralizada.</p>
+<h3 id="_1"><a class="headerlink" href="#_1" title="Permanent link">¶</a></h3>
+<h3 id="2-dashboard-principal">2. Dashboard principal<a class="headerlink" href="#2-dashboard-principal" title="Permanent link">¶</a></h3>
+<p>Al acceder al entorno de AHORA Connect, se carga un Dashboard inicial que ofrece una visión global del estado y la actividad de la API.</p>
+<h3 id="21-contadores-de-acceso-rapido">2.1. Contadores de acceso rápido<a class="headerlink" href="#21-contadores-de-acceso-rapido" title="Permanent link">¶</a></h3>
+<p>En la parte superior del Dashboard se muestran contadores de acceso rápido a los principales elementos configurables del entorno:</p>
+<ul>
+<li>
+<p>Objetos</p>
+</li>
+<li>
+<p>Procesos</p>
+</li>
+<li>
+<p>Vistas</p>
+</li>
+<li>
+<p>Aplicaciones</p>
+</li>
+<li>
+<p>Usuarios</p>
+</li>
+<li>
+<p>Roles</p>
+</li>
+<li>
+<p>Logs</p>
+</li>
+</ul>
+<p>Estos contadores permiten una navegación ágil hacia los módulos de administración correspondientes, facilitando la gestión operativa de la API.</p>
+<h3 id="_2"><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../docs_assets/images/kMujW-aX93xXWcJBAzV0BdkxIScOYsjQ1A.png" data-desc-position="bottom"><img alt="" src="../../docs_assets/images/kMujW-aX93xXWcJBAzV0BdkxIScOYsjQ1A.png"></a><a class="headerlink" href="#_2" title="Permanent link">¶</a></h3>
+<h3 id="_3"><a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<h3 id="22-modulo-de-llamadas-agrupadas">2.2. Módulo de llamadas agrupadas<a class="headerlink" href="#22-modulo-de-llamadas-agrupadas" title="Permanent link">¶</a></h3>
+<p>El Dashboard incluye un módulo analítico que agrupa las llamadas recibidas por la API según distintos criterios:</p>
+<ul>
+<li>
+<p>Por objeto (endpoint): muestra cuántas llamadas se han realizado a cada endpoint publicado.</p>
+</li>
+<li>
+<p>Por estado: separa las llamadas en Correctas y Erróneas , permitiendo identificar rápidamente posibles incidencias.</p>
+</li>
+<li>
+<p>Por tipo: clasifica las operaciones según su naturaleza (Consulta , Creación , Borrado).</p>
+</li>
+</ul>
+<p>Este módulo proporciona una visión consolidada del uso real de la API , permitiendo analizar patrones de consumo y detectar anomalías o errores de integración.</p>
+<h3 id="_4"><a class="headerlink" href="#_4" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../docs_assets/images/PyISuxO7CFqxdLKXwkPYJJYGNbenB-pILA.png" data-desc-position="bottom"><img alt="" src="../../docs_assets/images/PyISuxO7CFqxdLKXwkPYJJYGNbenB-pILA.png"></a></p>
+<h3 id="_5"><a class="headerlink" href="#_5" title="Permanent link">¶</a></h3>
+<h3 id="23-modulo-de-errores-recientes">2.3. Módulo de errores recientes<a class="headerlink" href="#23-modulo-de-errores-recientes" title="Permanent link">¶</a></h3>
+<p>Además, se incluye un módulo de diagnóstico que lista los últimos errores producidos en la ejecución de los endpoints de la API.  </p>
+<p>Desde este módulo es posible:</p>
+<ul>
+<li>
+<p>Consultar el detalle del error (endpoint, usuario, fecha, descripción).</p>
+</li>
+<li>
+<p>Identificar rápidamente los puntos de fallo en integraciones externas.</p>
+</li>
+<li>
+<p>Facilitar la resolución de incidencias técnicas en tiempo real.</p>
+</li>
+</ul>
+<h3 id="_6"><a class="headerlink" href="#_6" title="Permanent link">¶</a></h3>
+<h3 id="_7"><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../docs_assets/images/SrMhvOJta9BxoilYnmIeedc3G99hQXuL5A.png" data-desc-position="bottom"><img alt="" src="../../docs_assets/images/SrMhvOJta9BxoilYnmIeedc3G99hQXuL5A.png"></a><a class="headerlink" href="#_7" title="Permanent link">¶</a></h3>
+<h3 id="_8"><a class="headerlink" href="#_8" title="Permanent link">¶</a></h3>
+<h3 id="3-menu-connect">3. Menú Connect<a class="headerlink" href="#3-menu-connect" title="Permanent link">¶</a></h3>
+<p>El entorno incorpora un menú propio , denominado “Connect” , desde el cual se accede a todas las herramientas de configuración y mantenimiento de la API.</p>
+<p>Este menú contiene cuatro secciones principales:</p>
+<h3 id="_9"><a class="headerlink" href="#_9" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../docs_assets/images/U14YIf9ulFEnDhI9jaAjFIRWGhybfrTaZQ.png" data-desc-position="bottom"><img alt="" src="../../docs_assets/images/U14YIf9ulFEnDhI9jaAjFIRWGhybfrTaZQ.png"></a></p>
+<h3 id="_10"><a class="headerlink" href="#_10" title="Permanent link">¶</a></h3>
+<h3 id="31-api">3.1. API<a class="headerlink" href="#31-api" title="Permanent link">¶</a></h3>
+<p>Permite acceder a la configuración general de la API , incluyendo parámetros de configuración, autenticación, control de acceso y políticas de publicación.</p>
+<h3 id="_11"><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../docs_assets/images/Fda5d3SOMjqMI28pAOSgJ9h-EDQ_4zNzyw.png" data-desc-position="bottom"><img alt="" src="../../docs_assets/images/Fda5d3SOMjqMI28pAOSgJ9h-EDQ_4zNzyw.png"></a><a class="headerlink" href="#_11" title="Permanent link">¶</a></h3>
+<h3 id="_12"><a class="headerlink" href="#_12" title="Permanent link">¶</a></h3>
+<h3 id="32-objetos">3.2. Objetos<a class="headerlink" href="#32-objetos" title="Permanent link">¶</a></h3>
+<p>Desde esta opción se accede al administrador de objetos de la API , donde se definen y gestionan los endpoints disponibles previos a su publicación.</p>
+<p>El administrador puede:</p>
+<ul>
+<li>
+<p>Crear nuevos objetos para exponer.</p>
+</li>
+<li>
+<p>Modificar los objetos existentes (campos, vistas, permisos).</p>
+</li>
+<li>
+<p>Gestionar la estructura de los endpoints publicados.</p>
+</li>
+</ul>
+<h3 id="_13"><a class="headerlink" href="#_13" title="Permanent link">¶</a></h3>
+<h3 id="_14"><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../docs_assets/images/uBO2lJLvsUiQAWLLm_aIFJlWanNjcnjtpA.png" data-desc-position="bottom"><img alt="" src="../../docs_assets/images/uBO2lJLvsUiQAWLLm_aIFJlWanNjcnjtpA.png"></a><a class="headerlink" href="#_14" title="Permanent link">¶</a></h3>
+<h3 id="_15"><a class="headerlink" href="#_15" title="Permanent link">¶</a></h3>
+<h3 id="33-procesos">3.3. Procesos<a class="headerlink" href="#33-procesos" title="Permanent link">¶</a></h3>
+<p>Esta sección permite acceder a la gestión de los procesos utilizados por la API.</p>
+<p>Desde aquí, el administrador puede consultar, configurar o registrar los procedimientos SQL y procesos de tipo DLL que se ejecutan durante las operaciones de la API, garantizando que los procesos del ERP y los de la API estén perfectamente sincronizados.</p>
+<p>Los procesos gestionados desde este módulo tienen dos finalidades principales:</p>
+<ol>
+<li>
+<p>Procedimientos de CRUD (Create, Read, Update, Delete)<br>
+Asociados a los objetos publicados en la API, son los encargados de realizar las operaciones de inserción, consulta, modificación o eliminación de registros en la base de datos de AHORA 5.<br>
+Cada objeto puede tener asignado su propio conjunto de procedimientos para cada una de estas acciones.</p>
+</li>
+<li>
+<p>Procedimientos de actualización de facturas y procesos funcionales<br>
+Además de los CRUD estándar, desde este módulo también se controlan los procedimientos especiales que intervienen en la actualización de facturas de deudor , la gestión de estados o la sincronización de datos con los módulos internos de AHORA 5.<br>
+Estos procedimientos garantizan que las operaciones realizadas a través de AHORA Connect mantengan la coherencia con las reglas de negocio del ERP.</p>
+</li>
+</ol>
+<h3 id="_16"><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../docs_assets/images/Bv2Aui8zKrodvK_EJjKI95C1hl7fmTAi2w.png" data-desc-position="bottom"><img alt="" src="../../docs_assets/images/Bv2Aui8zKrodvK_EJjKI95C1hl7fmTAi2w.png"></a><a class="headerlink" href="#_16" title="Permanent link">¶</a></h3>
+<h3 id="34-vistas">3.4. Vistas<a class="headerlink" href="#34-vistas" title="Permanent link">¶</a></h3>
+<p>Esta sección permite acceder a la gestión de las vistas SQL utilizadas por la API para las operaciones de consulta (GET).</p>
+<p>Desde este módulo, el administrador puede consultar, configurar o registrar las vistas que definen la información devuelta por los endpoints de lectura, garantizando que los datos publicados estén alineados con la estructura y las reglas de negocio del ERP.</p>
+<p>Las vistas gestionadas desde este apartado cumplen dos objetivos principales:</p>
+<ol>
+<li>Definir las estructuras de datos publicadas en la API<br>
+Cada vista SQL representa la fuente de datos de un objeto de tipo consulta.<br>
+Estas vistas determinan qué campos se exponen, cómo se relacionan las tablas internas del ERP y qué filtros o condiciones se aplican para mostrar la información.</li>
+</ol>
+<p>De este modo, los endpoints GET de AHORA Connect devuelven únicamente los datos relevantes, respetando los criterios de seguridad y rendimiento definidos por el administrador.</p>
+<ol>
+<li>Simplificar el mantenimiento y la trazabilidad de los datos publicados<br>
+Al centralizar las vistas en este módulo, es posible conocer en todo momento qué estructura está vinculada a cada objeto publicado , así como su procedencia dentro del modelo de datos de AHORA 5.<br>
+Esto facilita tanto la depuración como la ampliación de los servicios expuestos en la API.</li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../docs_assets/images/yDRsMrtvg8bDMEwL9vjQJIe160cWuqc1Ew.png" data-desc-position="bottom"><img alt="" src="../../docs_assets/images/yDRsMrtvg8bDMEwL9vjQJIe160cWuqc1Ew.png"></a></p>
+<h3 id="4-personalizacion-y-administracion">4. Personalización y administración<a class="headerlink" href="#4-personalizacion-y-administracion" title="Permanent link">¶</a></h3>
+<p>Desde cualquiera de los mantenimientos anteriores, un administrador puede configurar, modificar o crear nuevos elementos personalizados para su publicación en la API.</p>
+<p>Esto permite adaptar el entorno a las necesidades específicas de cada proyecto, manteniendo la estructura y seguridad propias de AHORA Connect.</p>
+<p>Cada nuevo elemento puede asociarse a un OriginID de proyecto y debe respetar la nomenclatura recomendada (por ejemplo, usando prefijos o siglas de empresa) para evitar colisiones con los objetos estándar del sistema.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                    
+                  </article>
+                </div>
+              
+              
+                
+                <div class="fh-rightsidebar md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                  <div class="md-sidebar__scrollwrap">
+                    <div class="md-sidebar__inner">
+                      
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Introducción
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-dashboard-principal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Dashboard principal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#21-contadores-de-acceso-rapido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. Contadores de acceso rápido
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-modulo-de-llamadas-agrupadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. Módulo de llamadas agrupadas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#23-modulo-de-errores-recientes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. Módulo de errores recientes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-menu-connect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Menú Connect
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#31-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. API
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-objetos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Objetos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-procesos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Procesos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34-vistas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Vistas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-personalizacion-y-administracion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Personalización y administración
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                    </div>
+                  </div>
+                </div>
+              
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Volver al principio
+</button>
+        
+      </main>
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.path", "navigation.expand", "navigation.sections", "navigation.instant", "navigation.tracking", "navigation.top", "search.highlight", "search.suggest", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../../javascripts/fh-structural/utils.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-modal.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-copy.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-popover.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-namepropagator.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/flx-navbutton.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-versions.js"></script>
+      
+        <script src="../../javascripts/cultures/default_language.js"></script>
+      
+        <script src="../../javascripts/cultures/es.js"></script>
+      
+        <script src="../../javascripts/cultures/en.js"></script>
+      
+    
+    <dialog id="navigation-dialog" closedby="any">
+      <p class="input-group">
+        <label>Your flexys URL:</label>
+        <input type="text" id="navigation-dialog-flexy-url" value="https://">
+      </p>
+      <div class="button-container">
+        <button class="button" onclick="_nav(document.getElementById('navigation-dialog-flexy-url').value)">Confirm</button>
+      </div>
+    </dialog>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": false, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "zoom"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
