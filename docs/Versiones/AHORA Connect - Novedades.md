@@ -1,6 +1,6 @@
 # AHORA Connect - Novedades
 
-ℹ️ Información: En este artículo se detallan las novedades y correcciones cronológicas. Para saber cómo actualizar, consulta el artículo: [AHORA Connect - Actualización](../AHORA%20Connect%20-%20Instalación/AHORA%20Connect%20-%20Actualizacion.md).
+ℹ️ Información: En este artículo se detallan las novedades y correcciones cronológicas. Para saber cómo actualizar, consulta el artículo: [AHORA Connect - Actualización](../Instalación/AHORA%20Connect%20-%20Actualizacion.md).
 
 ### HISTÓRICO DE VERSIONES
 

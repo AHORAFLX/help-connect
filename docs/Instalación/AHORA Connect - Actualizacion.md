@@ -17,7 +17,7 @@ Para ello deberemos ir a la opción del menú:
 
   
 
-![](../../docs_assets/images/uO2jTIXcX7j6CQfKLI2IBIG2Z3Xt22-rSQ.png)
+![](../docs_assets/images/uO2jTIXcX7j6CQfKLI2IBIG2Z3Xt22-rSQ.png)
 
   
 
@@ -27,7 +27,7 @@ Una vez hecho esto, aparecerá el icono sobre la información y nos mostrará la
 
   
 
-![](../../docs_assets/images/POh8GLQJj1DpEFRTD7gdletrs4p-AaSfcQ.png)
+![](../docs_assets/images/POh8GLQJj1DpEFRTD7gdletrs4p-AaSfcQ.png)
 
   
 
@@ -35,11 +35,11 @@ En este momento, podremos proceder a descargarla y actualizarla.
 
   
 
-![](../../docs_assets/images/tZ7SYcKR0P3pNaDaKC_UZHhI62rokxgQNg.png)
+![](../docs_assets/images/tZ7SYcKR0P3pNaDaKC_UZHhI62rokxgQNg.png)
 
   
 
-![](../../docs_assets/images/OD3YUF3Z3Bb361_-lyXFLbS2EvHRhzgLAg.png)
+![](../docs_assets/images/OD3YUF3Z3Bb361_-lyXFLbS2EvHRhzgLAg.png)
 
   
 

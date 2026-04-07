@@ -41,7 +41,7 @@ Estos contadores permiten una navegación ágil hacia los módulos de administra
 
   
 
-### ![](../../docs_assets/images/kMujW-aX93xXWcJBAzV0BdkxIScOYsjQ1A.png)
+### ![](../docs_assets/images/kMujW-aX93xXWcJBAzV0BdkxIScOYsjQ1A.png)
 
 ###   
 
@@ -61,7 +61,7 @@ Este módulo proporciona una visión consolidada del uso real de la API , permit
 
 ###   
 
-![](../../docs_assets/images/PyISuxO7CFqxdLKXwkPYJJYGNbenB-pILA.png)
+![](../docs_assets/images/PyISuxO7CFqxdLKXwkPYJJYGNbenB-pILA.png)
 
 ###   
 
@@ -79,7 +79,7 @@ Desde este módulo es posible:
 
 ###   
 
-### ![](../../docs_assets/images/SrMhvOJta9BxoilYnmIeedc3G99hQXuL5A.png)
+### ![](../docs_assets/images/SrMhvOJta9BxoilYnmIeedc3G99hQXuL5A.png)
 
 ###   
 
@@ -95,7 +95,7 @@ Este menú contiene cuatro secciones principales:
 
 ###   
 
-![](../../docs_assets/images/U14YIf9ulFEnDhI9jaAjFIRWGhybfrTaZQ.png)
+![](../docs_assets/images/U14YIf9ulFEnDhI9jaAjFIRWGhybfrTaZQ.png)
 
 ###   
 
@@ -105,7 +105,7 @@ Permite acceder a la configuración general de la API , incluyendo parámetros d
 
   
 
-### ![](../../docs_assets/images/Fda5d3SOMjqMI28pAOSgJ9h-EDQ_4zNzyw.png)
+### ![](../docs_assets/images/Fda5d3SOMjqMI28pAOSgJ9h-EDQ_4zNzyw.png)
 
   
 
@@ -128,7 +128,7 @@ El administrador puede:
 
 ###   
 
-### ![](../../docs_assets/images/uBO2lJLvsUiQAWLLm_aIFJlWanNjcnjtpA.png)
+### ![](../docs_assets/images/uBO2lJLvsUiQAWLLm_aIFJlWanNjcnjtpA.png)
 
 ###   
 
@@ -156,7 +156,7 @@ Estos procedimientos garantizan que las operaciones realizadas a través de AHOR
 
   
 
-### ![](../../docs_assets/images/Bv2Aui8zKrodvK_EJjKI95C1hl7fmTAi2w.png)
+### ![](../docs_assets/images/Bv2Aui8zKrodvK_EJjKI95C1hl7fmTAi2w.png)
 
 ### 3.4. Vistas
 
@@ -182,7 +182,7 @@ Esto facilita tanto la depuración como la ampliación de los servicios expuesto
 
   
 
-![](../../docs_assets/images/yDRsMrtvg8bDMEwL9vjQJIe160cWuqc1Ew.png)
+![](../docs_assets/images/yDRsMrtvg8bDMEwL9vjQJIe160cWuqc1Ew.png)
 
 ### 4\. Personalización y administración
 

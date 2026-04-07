@@ -21,7 +21,7 @@ AHORA Connect publica automáticamente un Swagger totalmente funcional , que per
 
   * Ejecutar pruebas directas de los endpoints sin necesidad de herramientas externas.
 
-![](../../docs_assets/images/wgacri5UqdYlvHMxm04ty-elto_sYlnz4g.png)
+![](../docs_assets/images/wgacri5UqdYlvHMxm04ty-elto_sYlnz4g.png)
 
 Esta documentación interactiva facilita la comprensión del funcionamiento de cada objeto y acelera el desarrollo e integración de sistemas externos con AHORA ERP.
 
@@ -43,7 +43,7 @@ De esta manera, la API siempre mantiene una correspondencia directa entre los se
 
   
 
-### ![](../../docs_assets/images/utGblL5du4LPr-vzLh3_DXWfG99aLBZqQw.png)
+### ![](../docs_assets/images/utGblL5du4LPr-vzLh3_DXWfG99aLBZqQw.png)
 
 ###   
 
@@ -66,7 +66,7 @@ Estas pruebas no modifican la configuración de la API, pero sí permiten verifi
 
 ###   
 
-### ![](../../docs_assets/images/08HUKbEPuy__Jv99NcoRHutNAIllsVBNow.png)
+### ![](../docs_assets/images/08HUKbEPuy__Jv99NcoRHutNAIllsVBNow.png)
 
 ###   
 
@@ -78,7 +78,7 @@ Además del mantenimiento interno, AHORA Connect dispone de un acceso directo a 
 
   
 
-![](../../docs_assets/images/yux_7QQgj3vL-pez09DBEfpMdT2oAoIT7A.png)
+![](../docs_assets/images/yux_7QQgj3vL-pez09DBEfpMdT2oAoIT7A.png)
 
   
 
@@ -98,7 +98,7 @@ Esta información es fundamental para los desarrolladores que deseen conectar he
 
   
 
-![](../../docs_assets/images/5-_66LKXigcHct6hET3YzQABtnwomDPhew.png)
+![](../docs_assets/images/5-_66LKXigcHct6hET3YzQABtnwomDPhew.png)
 
   
 
@@ -106,7 +106,7 @@ Asimismo, es posible descargar el archivo JSON del Swagger , que puede importars
 
   
 
-![](../../docs_assets/images/G71WQueUwTVqNi2ZJSXUqQ6e-4IucRK9Wg.png)
+![](../docs_assets/images/G71WQueUwTVqNi2ZJSXUqQ6e-4IucRK9Wg.png)
 
   
 

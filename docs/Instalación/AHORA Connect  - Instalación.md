@@ -16,7 +16,7 @@ En primer lugar, deberemos indicar un nombre de proyecto y la contraseña del us
 
   
 
-![](../../docs_assets/images/zIvZYGb97U4Y0V0TehTFyg8EFQg1GUREig.png)
+![](../docs_assets/images/zIvZYGb97U4Y0V0TehTFyg8EFQg1GUREig.png)
 
   
 
@@ -33,7 +33,7 @@ A continuación deberemos indicar los siguientes datos acerca de la base de dato
 
   
 
-![](../../docs_assets/images/LO9hBx-G4noFip1YyDZSnKGhofQO9uBXPw.png)
+![](../docs_assets/images/LO9hBx-G4noFip1YyDZSnKGhofQO9uBXPw.png)
 
   
 
@@ -48,7 +48,7 @@ El siguiente paso será indicar los datos acerca de la base de datos de modelo d
 
   
 
-![](../../docs_assets/images/-qJ4fi4pktUGO9P4uj3nicxqLpFlGDM7qQ.png)
+![](../docs_assets/images/-qJ4fi4pktUGO9P4uj3nicxqLpFlGDM7qQ.png)
 
   
 
@@ -60,7 +60,7 @@ Por último, el instalador nos indicará los PATH por defecto donde se encuentra
 
   
 
-![](../../docs_assets/images/X73sKXuuL2gHqGiRGEZSDr_aOTcF6vwhRg.png)
+![](../docs_assets/images/X73sKXuuL2gHqGiRGEZSDr_aOTcF6vwhRg.png)
 
   
 
@@ -76,7 +76,7 @@ Este paso, no obstante, es totalmente opcional. En entornos de trabajo de almac�
 
   
 
-![](../../docs_assets/images/kzSwCcd_trqkINzaB-0_xoIAYs1axnAXWQ.png)
+![](../docs_assets/images/kzSwCcd_trqkINzaB-0_xoIAYs1axnAXWQ.png)
 
   
 
@@ -84,7 +84,7 @@ Posteriormente se podrá establecer o cambiar la cuenta de correo de envío desd
 
   
 
-![](../../docs_assets/images/tKGAlfDG9cA8qAZfedmd4Mt-Hw8CErT44Q.png)
+![](../docs_assets/images/tKGAlfDG9cA8qAZfedmd4Mt-Hw8CErT44Q.png)
 
   
 
@@ -96,7 +96,7 @@ Por último, se realizará la instalación:
 
   
 
-![](../../docs_assets/images/9ip1gZ7Hlz0U0-I0Ti_sAnzTQrUyTzID5w.png)
+![](../docs_assets/images/9ip1gZ7Hlz0U0-I0Ti_sAnzTQrUyTzID5w.png)
 
   
 
@@ -108,4 +108,4 @@ Y, tras esto, ya tendremos instalado AHORAConnect y podremos acceder a través d
 
   
 
-![](../../docs_assets/images/LyaDXVqd1aEhQmE6ZcjhRzE3tWXvIMPx8g.png)
+![](../docs_assets/images/LyaDXVqd1aEhQmE6ZcjhRzE3tWXvIMPx8g.png)
