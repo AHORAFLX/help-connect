@@ -42,6 +42,11 @@ El administrador puede definir objetos a exponer, gestionar procesos SQL/DLL aso
 
 [Detalles sobre el Uso de la API](Funcionalidad/AHORA%20Connect%20-%20Uso%20de%20la%20API.md)
 
+### Compras
+Permite registrar proveedores, monedas, series de facturación, facturas de acreedor (cabecera, líneas y desglose) y facturas rectificativas de proveedor.
+
+[Ver Compras](Funcionalidad/AHORA%20Connect%20-%20Compras.md)
+
 ## Versiones y Novedades
 
 AHORA Connect se actualiza continuamente para incorporar nuevos objetos gestionables y adaptarse a normativas emergentes. Consulte el registro de actualizaciones e implementaciones para mantenerse informado sobre las nuevas capacidades del conector.
