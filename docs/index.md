@@ -47,6 +47,11 @@ Permite registrar proveedores, monedas, series de facturación, facturas de acre
 
 [Ver Compras](Funcionalidad/AHORA%20Connect%20-%20Compras.md)
 
+### Funcionalidades disponibles
+Resumen completo de lo que expone AHORA Connect: circuitos de venta y compra (ofertas, pedidos, albaranes, facturas y cartera), facturas de deudor y acreedor, almacén y artículos, listas de precios, contabilidad y maestros. Incluye también el uso desde asistentes de IA (MCP) y un resumen técnico de procesos y vistas.
+
+[Ver Funcionalidades disponibles](Funcionalidad/AHORA%20Connect%20-%20Funcionalidades%20disponibles.md)
+
 ## Versiones y Novedades
 
 AHORA Connect se actualiza continuamente para incorporar nuevos objetos gestionables y adaptarse a normativas emergentes. Consulte el registro de actualizaciones e implementaciones para mantenerse informado sobre las nuevas capacidades del conector.
