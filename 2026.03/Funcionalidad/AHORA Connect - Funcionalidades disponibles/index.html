@@ -1,0 +1,1699 @@
+<!DOCTYPE html><html lang="es" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../AHORA%20Connect%20-%20Entorno/">
+      
+      
+        <link rel="next" href="../AHORA%20Connect%20-%20Uso%20de%20la%20API/">
+      
+      
+      <link rel="icon" href="../../docs_assets/images/ahora.webp">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.14">
+    
+    
+      
+        <title>AHORA Connect - Funcionalidades disponibles - AHORA Connect</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/custom-colors.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/base.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/code-highlighting.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/css-class-components.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/404-error.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/components/fh-modal.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/components/fh-copy.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/components/fh-namepropagator.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/fh-structural/components/fh-versions.css">
+    
+      <link rel="stylesheet" href="../../docs_assets/fh-structural/fonts/flags/flags.css">
+    
+      <link rel="stylesheet" href="../../docs_assets/fh-structural/fonts/flexygo/utils.css">
+    
+      <link rel="stylesheet" href="../../docs_assets/fh-structural/fonts/flexygo/flexygo-icons.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ahora-connect-funcionalidades-disponibles" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden="">
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="AHORA Connect" class="md-header__button md-logo" aria-label="AHORA Connect" data-md-component="logo">
+      
+  <img src="../../docs_assets/images/ahoraconnect.png" alt="logo">
+
+      Docs
+    </a>
+    <fh-versions></fh-versions>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+          </span>
+        </div>
+      </div>
+    </div>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="darkmode" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8m0-1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m5.657-8.157a.75.75 0 0 1 0 1.061l-1.061 1.06a.749.749 0 0 1-1.275-.326.75.75 0 0 1 .215-.734l1.06-1.06a.75.75 0 0 1 1.06 0Zm-9.193 9.193a.75.75 0 0 1 0 1.06l-1.06 1.061a.75.75 0 1 1-1.061-1.06l1.06-1.061a.75.75 0 0 1 1.061 0M8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0M3 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 3 8m13 0a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 16 8m-8 5a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 8 13m3.536-1.464a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.06 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061M2.343 2.343a.75.75 0 0 1 1.061 0l1.06 1.061a.75.75 0 0 1-.018 1.042.75.75 0 0 1-1.042.018l-1.06-1.06a.75.75 0 0 1 0-1.06Z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="fh-sidebar md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="fh-sidebarheader">
+                  <a href="../.." title="AHORA Connect" class="md-header__button md-logo" aria-label="AHORA Connect" data-md-component="logo">
+                    
+  <img src="../../docs_assets/images/ahoraconnect.png" alt="logo">
+
+                    Docs
+                  </a>
+                  <fh-versions></fh-versions>
+                </div>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+    
+    <ul class="md-nav__list" data-md-scrollfix="">
+        
+            
+            
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Introducción a AHORA Connect
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+        
+            
+            
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    Alcance Funcional
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Alcance Funcional
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Alcance%20Funcional/AHORA%20Connect%20-%20Alcance%20Funcional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Alcance Funcional
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Alcance%20Funcional/AHORA%20Connect%20-%20Personalizaciones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Personalizaciones
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+            
+            
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    Funcionalidad
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Funcionalidad
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AHORA%20Connect%20-%20Compras/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Compras
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AHORA%20Connect%20-%20Cumplimiento%20VeriFactu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Cumplimiento VeriFactu
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AHORA%20Connect%20-%20Entorno/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Entorno
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Funcionalidades disponibles
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Funcionalidades disponibles
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-descripcion-general" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Descripción general
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-alcance" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Alcance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Alcance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-circuitos-de-negocio" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.1. Circuitos de negocio
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-estados-que-conviene-conocer" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.2. Estados que conviene conocer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-consultas-preparadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.3. Consultas preparadas
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-circuito-de-ventas" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Circuito de ventas
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Circuito de ventas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-ofertas-de-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.1. Ofertas de cliente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-pedidos-de-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.2. Pedidos de cliente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-albaranes-de-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.3. Albaranes de cliente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-facturas-de-venta" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.4. Facturas de venta
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-facturas-rectificativas-de-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.5. Facturas rectificativas de cliente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-cartera-de-cobros" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.6. Cartera de cobros
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-circuito-de-compras" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Circuito de compras
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Circuito de compras">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-pedidos-de-proveedor" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.1. Pedidos de proveedor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-albaranes-de-proveedor" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.2. Albaranes de proveedor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-facturas-de-compra" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.3. Facturas de compra
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-facturas-rectificativas-de-proveedor" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.4. Facturas rectificativas de proveedor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-cartera-de-pagos" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.5. Cartera de pagos
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-facturas-de-deudor-y-de-acreedor" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Facturas de deudor y de acreedor
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-almacen-y-articulos" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Almacén y artículos
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-listas-de-precios" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Listas de precios
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-contabilidad" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Contabilidad
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-maestros" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Maestros
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-consideraciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Consideraciones
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-uso-desde-asistentes-de-ia-mcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Uso desde asistentes de IA (MCP)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Uso desde asistentes de IA (MCP)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-que-puede-hacer-el-asistente" class="md-nav__link">
+    <span class="md-ellipsis">
+      11.1. Qué puede hacer el asistente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-seguridad" class="md-nav__link">
+    <span class="md-ellipsis">
+      11.2. Seguridad
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-arquitectura-tecnica-resumen" class="md-nav__link">
+    <span class="md-ellipsis">
+      12. Arquitectura técnica (resumen)
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../AHORA%20Connect%20-%20Uso%20de%20la%20API/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Uso de la API
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+            
+            
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    Instalación
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Instalación
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Instalaci%C3%B3n/AHORA%20Connect%20%20-%20Instalaci%C3%B3n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Instalación
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Instalaci%C3%B3n/AHORA%20Connect%20-%20Actualizacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Actualizacion
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+            
+            
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    Versiones
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            Versiones
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Versiones/AHORA%20Connect%20-%20Novedades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    AHORA Connect - Novedades
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+    </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            <div class="fh-maincontainer">
+              
+                <div class="md-content" data-md-component="content">
+                  <article class="md-content__inner md-typeset">
+                    
+                      
+
+
+
+<h1 id="ahora-connect-funcionalidades-disponibles">AHORA Connect - Funcionalidades disponibles<a class="headerlink" href="#ahora-connect-funcionalidades-disponibles" title="Permanent link">¶</a></h1>
+<h2 id="1-descripcion-general">1. Descripción general<a class="headerlink" href="#1-descripcion-general" title="Permanent link">¶</a></h2>
+<p>AHORA Connect es la API de <strong>AHORA 5 ERP</strong>. Permite que aplicaciones externas consulten y registren información del ERP sin entrar en él: gestión comercial de clientes y proveedores (ofertas, pedidos, albaranes y facturas), cartera de cobros y pagos, almacén (artículos, stock, lotes y números de serie), maestros y contabilidad.</p>
+<p>Todas las operaciones se exponen a través de la WebAPI de Flexygo, de dos formas:</p>
+<ul>
+<li><strong>Operaciones CRUD sobre los objetos</strong>: consultar, dar de alta, modificar y borrar registros.</li>
+<li><strong>Procesos (menús):</strong> reproducen las acciones del ERP, como generar un albarán desde un pedido, actualizar una factura o cobrar un efecto.</li>
+</ul>
+<h2 id="2-alcance">2. Alcance<a class="headerlink" href="#2-alcance" title="Permanent link">¶</a></h2>
+<h3 id="21-circuitos-de-negocio">2.1. Circuitos de negocio<a class="headerlink" href="#21-circuitos-de-negocio" title="Permanent link">¶</a></h3>
+<p>En los dos circuitos, el punto de entrada es el <strong>pedido</strong>. Los albaranes y las facturas de venta y de compra no se dan de alta directamente: se generan a partir de las líneas del pedido.</p>
+<ul>
+<li><strong>Circuito de venta</strong>: oferta → pedido de cliente → albarán → factura de venta → efectos (vencimientos) → cobro.</li>
+<li><strong>Circuito de compra</strong>: pedido de proveedor → albarán de proveedor → factura de compra → efectos → pago.</li>
+<li><strong>Facturas</strong> sin pedido ni albarán: facturas de <strong>deudor</strong> (emitidas a clientes) y de <strong>acreedor</strong> (recibidas de proveedores), para servicios, gastos e ingresos varios, con líneas por tipo de IVA y desglose contable.</li>
+</ul>
+<h3 id="22-estados-que-conviene-conocer">2.2. Estados que conviene conocer<a class="headerlink" href="#22-estados-que-conviene-conocer" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>Pedido</strong>: PENDIENTE mientras le quedan líneas por servir o recibir; COMPLETADO cuando no; ANULADO.</li>
+<li><strong>Albarán</strong>: Albarán (sin actualizar), Actualizado (ya ha movido el stock), Facturado (ya está en una factura) y No facturable.</li>
+<li><strong>Factura</strong>: no actualizada (se puede modificar o borrar) o actualizada (contabilizada, con asiento y con sus efectos generados).</li>
+<li><strong>Efecto de cliente</strong>: está pendiente de cobro mientras no esté Cobrado, Sustituido ni sea Incobrable. Solo se puede cobrar en los estados Generado, Recibido/Aceptado, Remesado, Impagado y los estados 7 y 8. Un efecto Asignado a remesa hay que pasarlo antes a Remesado.</li>
+<li><strong>Efecto de proveedor</strong>: solo se puede pagar en estado Generado o Aceptado.</li>
+</ul>
+<h3 id="23-consultas-preparadas">2.3. Consultas preparadas<a class="headerlink" href="#23-consultas-preparadas" title="Permanent link">¶</a></h3>
+<p>Además de los objetos, AHORA Connect incluye tres consultas ya resueltas:</p>
+<ul>
+<li><strong>Cobros pendientes de un cliente</strong>: efectos pendientes de cobro, los vencidos primero, con el total pendiente y el vencido.</li>
+<li><strong>Pedidos pendientes de servir</strong>: pedidos de cliente con líneas sin albaranear o sin facturar, con lo que falta de cada uno.</li>
+<li><strong>Resumen de facturación de un periodo</strong>: total facturado a clientes y recibido de proveedores, y facturas sin actualizar.</li>
+</ul>
+<h2 id="3-circuito-de-ventas">3. Circuito de ventas<a class="headerlink" href="#3-circuito-de-ventas" title="Permanent link">¶</a></h2>
+<h3 id="31-ofertas-de-cliente">3.1. Ofertas de cliente<a class="headerlink" href="#31-ofertas-de-cliente" title="Permanent link">¶</a></h3>
+<p>Alta, modificación y borrado de <strong>ofertas</strong> (presupuestos) y de sus <strong>líneas</strong>. Cada oferta se identifica por su número y su <strong>revisión</strong>.</p>
+<ul>
+<li><strong>Estados de la oferta</strong>: Rechazada, Generada, Aceptada, Formalizada, No facturable y Certificada.</li>
+<li><strong>Estados de la línea</strong>: Anulado, Oferta, Marcar para pedido y Pedido (ya pasada a un pedido).</li>
+</ul>
+<p>Acciones sobre la oferta:</p>
+<ul>
+<li><strong>Generar Pedido</strong>: convierte la oferta en un pedido de cliente.</li>
+</ul>
+<h3 id="32-pedidos-de-cliente">3.2. Pedidos de cliente<a class="headerlink" href="#32-pedidos-de-cliente" title="Permanent link">¶</a></h3>
+<p><strong>Cabecera del pedido</strong>: alta, modificación y borrado. Los datos principales son:</p>
+<ul>
+<li><strong>Empresa, serie del pedido</strong> (Normal, Rectificativa, Recuperación de IVA o Verificable) y <strong>fecha</strong>. La empresa y la serie son obligatorias al dar de alta.</li>
+<li><strong>Cliente</strong>, contacto del pedido, contacto del albarán y contacto de la factura.</li>
+<li><strong>Moneda</strong> y cambio a euros, descuento, pronto pago, forma de pago, tipo de cliente y recargo de equivalencia.</li>
+<li><strong>Lista de precios de cliente</strong>. Si no se indica, se usa la 0 (por defecto). Un pedido sin lista no se ve en el ERP.</li>
+<li><strong>Representante</strong>, número de pedido del cliente, observaciones, y bloqueo con su motivo.</li>
+</ul>
+<p><strong>Líneas del pedido</strong>: artículo, almacén, cantidad, precio (en euros y en moneda), descuento, IVA, descripción, operación fiscal, bienes o servicios, sujeto pasivo, retención, lote, número de serie y propiedades (P1 a P10).</p>
+<p>Acciones sobre las <strong>líneas</strong> del pedido:</p>
+<ul>
+<li><strong>Marcar para Albarán / Desmarcar de Albarán</strong>: indica qué líneas entrarán en el próximo albarán.</li>
+<li><strong>Agregar a Albarán</strong>: añade la línea a un albarán existente (se indica el albarán).</li>
+<li><strong>Eliminar del Albarán</strong>: quita la línea del albarán en el que está.</li>
+<li><strong>Marcar para Factura / Desmarcar de Factura</strong>: indica qué líneas entrarán en la próxima factura.</li>
+<li><strong>Eliminar Línea de Factura</strong>: quita la línea de la factura en la que está.</li>
+<li><strong>Anular Línea / Reactivar</strong> Línea: anula una línea pendiente o la recupera.</li>
+</ul>
+<p>Acciones sobre la <strong>cabecera</strong> del pedido:</p>
+<ul>
+<li><strong>Generar Albaranes</strong>: genera el albarán del pedido. El albarán queda sin actualizar (todavía no descuenta stock) y el pedido pasa a COMPLETADO si no le quedan líneas.</li>
+<li><strong>Actualizar Albaranes</strong>: actualiza los albaranes del pedido y mueve el stock. Se puede indicar la fecha de actualización y un albarán concreto.</li>
+<li><strong>Desactualizar Albaranes</strong>: deshace la actualización. Se puede indicar un albarán concreto.</li>
+<li><strong>Eliminar Albaranes No Actualizados</strong>: se puede indicar un albarán concreto.</li>
+<li><strong>Generar Facturas</strong>: genera la factura del pedido. Se puede indicar la fecha de factura.</li>
+<li><strong>Actualizar Facturas</strong>: se puede indicar la fecha y una factura concreta.</li>
+<li><strong>Eliminar Facturas No Actualizadas</strong>: se puede indicar una factura concreta.</li>
+</ul>
+<h3 id="33-albaranes-de-cliente">3.3. Albaranes de cliente<a class="headerlink" href="#33-albaranes-de-cliente" title="Permanent link">¶</a></h3>
+<p>Los albaranes de venta se generan desde el pedido; <strong>no se crean ni se borran directamente</strong> por la API. Se pueden <strong>modificar</strong> sus datos de cabecera.</p>
+<p>Acciones sobre el albarán:</p>
+<ul>
+<li>Actualizar Albarán / Desactualizar Albarán.</li>
+<li>Eliminar Albarán.</li>
+<li>Facturar Albarán: genera la factura de venta del albarán. Se puede indicar la fecha de factura.</li>
+</ul>
+<h3 id="34-facturas-de-venta">3.4. Facturas de venta<a class="headerlink" href="#34-facturas-de-venta" title="Permanent link">¶</a></h3>
+<p>Las facturas de venta se generan desde el pedido o desde el albarán, y se pueden <strong>modificar</strong> mientras no estén actualizadas.</p>
+<p>Acciones sobre la factura:</p>
+<ul>
+<li><strong>Actualizar Factura de Venta</strong>: la contabiliza y genera sus efectos. Se indica la fecha de actualización.</li>
+<li><strong>Eliminar Factura</strong>: solo si la factura no está actualizada.</li>
+</ul>
+<p>Consultas disponibles: totales de las facturas de venta, sus vencimientos y su estado de envío a Hacienda (VERI*FACTU).</p>
+<h3 id="35-facturas-rectificativas-de-cliente">3.5. Facturas rectificativas de cliente<a class="headerlink" href="#35-facturas-rectificativas-de-cliente" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>Rectificada registrada</strong>: relaciona una factura rectificativa con la factura del ERP que rectifica.</li>
+<li><strong>Rectificada sin registro</strong>: asocia a la rectificativa una factura que no está en el ERP (por ejemplo, anterior a su implantación), identificada por su número, serie y fecha.</li>
+</ul>
+<h3 id="36-cartera-de-cobros">3.6. Cartera de cobros<a class="headerlink" href="#36-cartera-de-cobros" title="Permanent link">¶</a></h3>
+<p>Los <strong>efectos</strong> (vencimientos) de cliente se generan al actualizar una factura de venta o de deudor, según su forma de pago. Se pueden <strong>modificar</strong>, pero no crear ni borrar.</p>
+<p>Acciones sobre el efecto:</p>
+<ul>
+<li><strong>Cobrar Efecto</strong>: se indica la fecha de cobro y si se cobra al vencimiento. Opcionalmente, cuenta de ajuste, importe y cuenta de gastos, y cambio a euros de los gastos.</li>
+<li><strong>Deshacer Cobro</strong>.</li>
+</ul>
+<h2 id="4-circuito-de-compras">4. Circuito de compras<a class="headerlink" href="#4-circuito-de-compras" title="Permanent link">¶</a></h2>
+<h3 id="41-pedidos-de-proveedor">4.1. Pedidos de proveedor<a class="headerlink" href="#41-pedidos-de-proveedor" title="Permanent link">¶</a></h3>
+<p><strong>Cabecera del pedido</strong>: alta, modificación y borrado. Los datos son equivalentes a los del pedido de cliente, con estas particularidades:</p>
+<ul>
+<li><strong>Serie del pedido</strong>: Normal, Rectificativa, Autofactura intracomunitaria, Autofactura sujeto pasivo o Factura de aduanas.</li>
+<li><strong>Lista de precios de proveedor</strong>, tipo de proveedor, transportista, número de pedido del proveedor y fecha de entrega.</li>
+</ul>
+<p><strong>Líneas del pedido</strong> y acciones sobre las líneas: las mismas que en el pedido de cliente (marcar y desmarcar para albarán y para factura, agregar a albarán, eliminar de albarán y de factura, anular y reactivar).</p>
+<p>Acciones sobre la <strong>cabecera del pedido</strong>:</p>
+<ul>
+<li><strong>Generar Albaranes</strong>: opcionalmente, con el número de albarán del proveedor.</li>
+<li>Actualizar Albaranes / Desactualizar Albaranes / Eliminar Albaranes No Actualizados.</li>
+<li><strong>Generar Facturas</strong>: se indica el número de factura del proveedor (obligatorio) y, opcionalmente, la fecha.</li>
+<li>Actualizar Facturas / Eliminar Facturas No Actualizadas.</li>
+</ul>
+<h3 id="42-albaranes-de-proveedor">4.2. Albaranes de proveedor<a class="headerlink" href="#42-albaranes-de-proveedor" title="Permanent link">¶</a></h3>
+<p>Se generan desde el pedido; <strong>no se crean ni se borran directamente</strong>. Se pueden modificar sus datos de cabecera.</p>
+<p>Acciones sobre el albarán:</p>
+<ul>
+<li>Actualizar Albarán / Desactualizar Albarán.</li>
+<li>Eliminar Albarán.</li>
+<li><strong>Facturar Albarán:</strong> se indica el número de factura del proveedor y, opcionalmente, la fecha.</li>
+</ul>
+<h3 id="43-facturas-de-compra">4.3. Facturas de compra<a class="headerlink" href="#43-facturas-de-compra" title="Permanent link">¶</a></h3>
+<p>Se generan desde el pedido o desde el albarán y se pueden modificar mientras no estén actualizadas.</p>
+<p>Acciones sobre la factura:</p>
+<ul>
+<li><strong>Actualizar Factura de Compra</strong>: se indica la fecha de actualización.</li>
+<li><strong>Eliminar Factura</strong>: solo si no está actualizada.</li>
+</ul>
+<p>Consultas disponibles: totales de las facturas de compra y sus vencimientos.</p>
+<h3 id="44-facturas-rectificativas-de-proveedor">4.4. Facturas rectificativas de proveedor<a class="headerlink" href="#44-facturas-rectificativas-de-proveedor" title="Permanent link">¶</a></h3>
+<p>Igual que en ventas: relación con la factura rectificada registrada en el ERP, o con una factura sin registro identificada por número, serie y fecha.</p>
+<h3 id="45-cartera-de-pagos">4.5. Cartera de pagos<a class="headerlink" href="#45-cartera-de-pagos" title="Permanent link">¶</a></h3>
+<p>Los efectos de proveedor se generan al actualizar una factura de compra o de acreedor. Se pueden modificar, pero no crear ni borrar.</p>
+<p>Acciones sobre el efecto:</p>
+<ul>
+<li><strong>Pagar Efecto</strong>: se indica la fecha de pago y si se paga al vencimiento. Opcionalmente, cuenta de ajuste, importe y cuenta de gastos, y cambio a euros de los gastos.</li>
+<li><strong>Deshacer Pago</strong>.</li>
+</ul>
+<h2 id="5-facturas-de-deudor-y-de-acreedor">5. Facturas de deudor y de acreedor<a class="headerlink" href="#5-facturas-de-deudor-y-de-acreedor" title="Permanent link">¶</a></h2>
+<p>Facturas <strong>sin pedido ni albarán</strong>. Se dan de alta, se modifican y se borran directamente, con sus líneas y su desglose:</p>
+<ul>
+<li><strong>Cabecera</strong> de la factura.</li>
+<li><strong>Líneas</strong>: base imponible por tipo de IVA y retención, con su operación fiscal (bienes o servicios).</li>
+<li><strong>Desglose contable</strong>: reparto de la base por subcuentas de ingreso o de gasto (y centro de coste) para el asiento. En las de deudor, el desglose debe cuadrar con las líneas.</li>
+</ul>
+<p>Acciones:</p>
+<ul>
+<li><strong>Actualizar Facturas Emitidas</strong> (deudor)</li>
+<li><strong>Actualizar Facturas Recibidas</strong> (acreedor): se indican la factura y la fecha de actualización.</li>
+</ul>
+<p>Consultas disponibles: totales y vencimientos de ambos tipos de factura, y estado de envío a Hacienda de las facturas de deudor.</p>
+<h2 id="6-almacen-y-articulos">6. Almacén y artículos<a class="headerlink" href="#6-almacen-y-articulos" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Artículos</strong>: alta, modificación y borrado, con su familia, precios, IVA y si llevan control de lotes, números de serie o propiedades (tallas, colores). Estados: Activo y Anulado.</li>
+<li><strong>Familias de artículos</strong>: clasificación del catálogo y, según configuración, sus cuentas contables y si sus artículos llevan lotes o series.</li>
+<li><strong>Definición de producto</strong> y <strong>valores de propiedad</strong>: campos P1 a P10 que describen los artículos configurables, con su tipo de dato, y sus valores posibles (por ejemplo, la talla 42).</li>
+<li>Combinaciones de <strong>propiedades</strong> de un artículo que se controlan en stock.</li>
+<li><strong>Lotes</strong>: con su caducidad. Los lotes liquidados o bloqueados no admiten movimientos.</li>
+<li><strong>Números de serie</strong>: estados Creado, Circulación, Reservado, Liquidado, Bloqueado y Pedido.</li>
+<li><strong>Almacenes</strong>: tipos Tránsito, Propio, Externo, Intermedio, Ficticio, Envases y Muelles.</li>
+<li><strong>Movimientos manuales de almacén</strong>: entradas, salidas y regularizaciones de stock, con lote, serie o propiedades. Solo se pueden crear; no se modifican ni se borran.</li>
+</ul>
+<p>Consultas de stock:</p>
+<ul>
+<li>Stock de un almacén por artículo.</li>
+<li>Stock de un artículo por almacén, lotes, series y propiedades.</li>
+<li>Stock por combinación de propiedades, por lote y por número de serie.</li>
+</ul>
+<h2 id="7-listas-de-precios">7. Listas de precios<a class="headerlink" href="#7-listas-de-precios" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Listas de precios de cliente</strong>: alta, modificación y borrado de listas (la 0 es la de defecto y no se puede borrar) y de los precios de sus artículos, por tramo de cantidad, fecha de inicio y tipo de unidad, con hasta cinco descuentos. Tipos de lista: Normal, Delegación y Cliente. La lista se indica en el cliente, en las ofertas y en los pedidos de cliente.</li>
+<li><strong>Listas de precios de proveedor</strong>: alta, modificación y borrado de listas y de sus precios por artículo y tramo de cantidad. La lista se indica en el pedido de proveedor.</li>
+</ul>
+<h2 id="8-contabilidad">8. Contabilidad<a class="headerlink" href="#8-contabilidad" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Ejercicios contables</strong> de cada empresa, con su fecha de inicio y de fin.</li>
+<li><strong>Cuentas y subcuentas</strong> del plan contable de cada ejercicio.</li>
+<li><strong>Asientos</strong>: se consultan y se modifican apunte a apunte (subcuenta, debe o haber, importe y concepto).</li>
+</ul>
+<p>Acciones:</p>
+<ul>
+<li><strong>Introducir Asiento</strong>: asiento manual. Se indican la fecha y el diario y, opcionalmente, el documento, su fecha, las líneas, el contador del diario y el número de documento del diario.</li>
+<li><strong>Eliminar Asiento</strong>: elimina un asiento completo.</li>
+</ul>
+<h2 id="9-maestros">9. Maestros<a class="headerlink" href="#9-maestros" title="Permanent link">¶</a></h2>
+<p>Todos se pueden dar de alta, modificar y borrar.</p>
+<ul>
+<li><strong>Clientes</strong> (las plantas o direcciones de un cliente llevan su código más un sufijo, por ejemplo 00005001), con sus <strong>contactos</strong> de facturación (se crea uno automáticamente al dar de alta el cliente) y sus <strong>domiciliaciones</strong> bancarias.</li>
+<li><strong>Proveedores y acreedores</strong>, con sus contactos de facturación y sus domiciliaciones bancarias.</li>
+<li><strong>Empresas</strong>, con su tipo de certificación fiscal (VERI*FACTU, TBAI, NO VERI*FACTU, SII, SII+TBAI o NO ACOGIDO RRSIF), sus delegaciones, sus domiciliaciones bancarias y sus periodos de alta en los regímenes OSS, IOSS y RECC (criterio de caja).</li>
+<li><strong>Empleados</strong> (estados Activo y Baja) y <strong>departamentos</strong>.</li>
+<li><strong>Formas de pago</strong> y sus <strong>vencimientos</strong> (días, porcentaje y tipo de efecto). La forma de pago 0 no se puede borrar.</li>
+<li>Tipos de IVA, impuestos indirectos (IVA, IGIC, IPSI) y <strong>retenciones</strong>.</li>
+<li><strong>Series</strong> de ventas y de compras, y sus series <strong>rectificativas</strong>. Una serie de ventas ** verificable** envía sus facturas a Hacienda; su serie rectificativa también debe serlo.</li>
+<li><strong>Monedas</strong> y su cambio.</li>
+<li><strong>Bancos</strong> y <strong>sucursales</strong>.</li>
+<li><strong>Países</strong>, <strong>provincias</strong> y <strong>poblaciones</strong>. El tipo del país decide el régimen de IVA de clientes y proveedores.</li>
+</ul>
+<h2 id="10-consideraciones">10. Consideraciones<a class="headerlink" href="#10-consideraciones" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Seguridad</strong>: la API trabaja con los permisos del usuario que inicia sesión. Además, el ERP comprueba los ** permisos de su empleado** al ejecutar cada acción. Aunque un objeto o proceso esté disponible en la API, el ERP puede rechazarlo con el mensaje «El empleado no tiene acceso a la opción del ERP».</li>
+<li><strong>Una sesión por empleado</strong>: si otro usuario entra con el mismo empleado (por ejemplo, desde la web), la sesión anterior se cierra. Las consultas devuelven entonces «La sesión del ERP se ha cerrado porque otro usuario ha entrado con el mismo empleado» o «Sentencia SQL en blanco no válida», y hay que volver a iniciar sesión.</li>
+<li><strong>Precios de las líneas</strong>: al dar de alta una línea de pedido por la API, conviene indicar el precio y el descuento, tomados de la lista de precios del cliente o del proveedor.</li>
+<li><strong>Albaranes y stock</strong>: generar un albarán no mueve el stock; lo mueve ** actualizarlo**.</li>
+<li><strong>Importes</strong>: van en euros, salvo los campos que terminan en Moneda.</li>
+<li><strong>Usuarios</strong>: la API no gestiona usuarios ni roles de la aplicación. Para que un empleado nuevo pueda entrar, hay que crearle un usuario desde la propia aplicación y enlazarlo a su empleado.</li>
+</ul>
+<h2 id="11-uso-desde-asistentes-de-ia-mcp">11. Uso desde asistentes de IA (MCP)<a class="headerlink" href="#11-uso-desde-asistentes-de-ia-mcp" title="Permanent link">¶</a></h2>
+<p>AHORA Connect publica un <strong>servidor MCP</strong> (Model Context Protocol), el estándar con el que los asistentes de IA se conectan a aplicaciones externas. Con él, un asistente compatible (por ejemplo, Claude) puede hacer todo lo descrito en este artículo a partir de peticiones en lenguaje natural, como «¿qué pedidos de proveedor tengo pendientes sin albarán?» o «crea un pedido de venta al cliente nacional con 4 collares de perlas». Para obtener más información acerca de la configuración de este punto, consultar el artículo <a href="https://ayuda.ahora.es/Flexygo/10.x/Help/AIAssistants/1TryIt/">Pruébalo: un asistente de IA trabajando con tu aplicación (MCP)</a>.</p>
+<h3 id="111-que-puede-hacer-el-asistente">11.1. Qué puede hacer el asistente<a class="headerlink" href="#111-que-puede-hacer-el-asistente" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>Saber con quién trabaja</strong>: el usuario conectado, su rol y la fecha y hora de la aplicación, para interpretar bien expresiones como «hoy» o «este mes».</li>
+<li><strong>Conocer la aplicación</strong>: los objetos y procesos disponibles, con las descripciones de negocio que se recogen en este artículo, y los campos de cada objeto.</li>
+<li><strong>Consultar</strong>: buscar, listar y leer registros con filtros, y calcular totales, recuentos y medias sobre todos los registros que cumplen un criterio.</li>
+<li><strong>Usar las consultas preparadas</strong> y las vistas de consulta (stock, totales y vencimientos de facturas, estado de envío a Hacienda).</li>
+<li><strong>Registrar</strong>: dar de alta, modificar y borrar registros.</li>
+<li><strong>Ejecutar procesos</strong>: generar y actualizar albaranes y facturas, cobrar y pagar efectos, introducir asientos, etc.</li>
+<li><strong>Atender decisiones pendientes</strong> del usuario, como aprobaciones. Una decisión tomada se puede deshacer durante el minuto siguiente.</li>
+</ul>
+<h3 id="112-seguridad">11.2. Seguridad<a class="headerlink" href="#112-seguridad" title="Permanent link">¶</a></h3>
+<ul>
+<li>El asistente trabaja con la <strong>misma seguridad que el usuario</strong> que ha iniciado sesión: solo ve y hace lo que ese usuario puede ver y hacer, y el ERP sigue comprobando los permisos de su empleado.</li>
+<li><strong>Antes de modificar datos</strong> o ejecutar un proceso, el asistente indica qué registro y qué cambio va a hacer, y <strong>espera la confirmación del usuario</strong>. Después vuelve a leer el registro para informar de cómo ha quedado.</li>
+<li>Según la configuración, la aplicación puede mostrar además su <strong>propia ventana de confirmación</strong> al ejecutar un proceso.</li>
+<li>Si el usuario no tiene acceso a un objeto o proceso, el asistente recibe una negativa y lo comunica, sin reintentarlo.</li>
+<li>La sesión del asistente <strong>ocupa la sesión del empleado</strong>: si el mismo usuario entra a la vez desde la web, una de las dos sesiones se cierra (ver el apartado 10).</li>
+</ul>
+<h2 id="12-arquitectura-tecnica-resumen">12. Arquitectura técnica (resumen)<a class="headerlink" href="#12-arquitectura-tecnica-resumen" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Plataforma base</strong>: Flexygo</li>
+<li><strong>Interfaz de integración</strong>: WebAPI REST</li>
+<li><strong>Autenticación</strong>: OAuth 2.0 (código de autorización con PKCE), con ámbitos de lectura y de escritura</li>
+<li><strong>Operaciones soportadas</strong>: CRUD sobre los objetos y procesos (menús) para las acciones de negocio</li>
+<li><strong>Formato de intercambio</strong>: JSON</li>
+</ul>
+<p>Objetos de <strong>solo modificación</strong> (se generan desde otros documentos):</p>
+<ul>
+<li>Albaranes de cliente y de proveedor.</li>
+<li>Facturas de venta y de compra.</li>
+<li>Efectos de cliente y de proveedor.</li>
+<li>Apuntes contables.</li>
+</ul>
+<p>Objetos de <strong>solo alta</strong>:</p>
+<ul>
+<li>Movimientos manuales de almacén.</li>
+</ul>
+<p>Procesos por objeto:</p>
+<ul>
+<li><strong>Oferta de cliente</strong>: pACO_Ofertas_Cliente_GenerarPed.</li>
+<li><strong>Cabecera de pedido de cliente</strong>: pACO_Pedidos_Cliente_Albaranear, pACO_Pedidos_Cliente_Albaranes_Actualizar, pACO_Pedidos_Cliente_Albaranes_DesActualizar, pACO_Pedidos_Cliente_EliminarAlbaran, pACO_Pedidos_Cliente_Facturar, pACO_Pedidos_Cliente_Facturas_Actualizar, pACO_Pedidos_Cliente_EliminarFactura.</li>
+<li><strong>Líneas de pedido de cliente</strong>: pACO_Pedidos_Cliente_Lineas_MarcarAlbaran, pACO_Pedidos_Cliente_Lineas_DesMarcarAlbaran, pACO_Pedidos_Cliente_Lineas_AgregarAlbaran, pLineaPedido_EliminarAlbaran, pACO_Pedidos_Cliente_Lineas_MarcarFactura, pACO_Pedidos_Cliente_Lineas_DesMarcarFactura, pACO_Pedidos_Cliente_Lineas_EliminarLineaFactura, pLineaPedido_Anular, pLineaPedido_Recuperar.</li>
+<li><strong>Albarán de cliente</strong>: pACO_Albaranes_Cliente_Actualizar, pACO_Albaranes_Cliente_DesActualizar, pACO_Albaranes_Cliente_EliminarAlbaran, pACO_Albaranes_Cliente_Facturar.</li>
+<li><strong>Factura de venta</strong>: pACO_Facturas_Venta_Actualizar, pACO_Facturas_Venta_Cliente_EliminarFactura.</li>
+<li><strong>Efecto de cliente</strong>: pACO_Factura_Cliente_Efecto_Cobrar, pACO_Factura_Cliente_Efecto_CobrarDeshacer.</li>
+<li><strong>Cabecera de pedido de proveedor</strong>: pACO_Pedidos_Proveedor_Albaranear, pACO_Pedidos_Proveedor_Albaranes_Actualizar, pACO_Pedidos_Proveedor_Albaranes_DesActualizar, pACO_Pedidos_Proveedor_EliminarAlbaran, pACO_Pedidos_Proveedor_Facturar, pACO_Pedidos_Proveedor_Facturas_Actualizar, pACO_Pedidos_Proveedor_EliminarFactura.</li>
+<li><strong>Líneas de pedido de proveedor</strong>: pACO_Pedidos_Proveedor_Lineas_MarcarAlbaran, pACO_Pedidos_Proveedor_Lineas_DesMarcarAlbaran, pACO_Pedidos_Proveedor_Lineas_AgregarAlbaran, pLineaPedidoP_EliminarAlbaran, pACO_Pedidos_Proveedor_Lineas_MarcarFactura, pACO_Pedidos_Proveedor_Lineas_DesMarcarFactura, pACO_Pedidos_Proveedor_Lineas_EliminarLineaFactura, pLineaPedidoP_Anular, pLineaPedidoP_Recuperar.</li>
+<li><strong>Albarán de proveedor</strong>: pACO_Albaranes_Proveedor_Actualizar, pACO_Albaranes_Proveedor_DesActualizar, pACO_Albaranes_Proveedor_EliminarAlbaran, pACO_Albaranes_Proveedor_Facturar.</li>
+<li><strong>Factura de compra</strong>: pACO_Facturas_Compra_Actualizar, pACO_Facturas_Compra_Proveedor_EliminarFactura.</li>
+<li><strong>Efecto de proveedor</strong>: pACO_Factura_Proveedor_Efecto_Pagar, pACO_Factura_Proveedor_Efecto_PagarDeshacer.</li>
+<li><strong>Factura de deudor</strong>: pACO_Facturas_Emitidas_Actualizar.</li>
+<li><strong>Factura de acreedor</strong>: pACO_Facturas_Recibidas_Actualizar.</li>
+<li><strong>Asientos contables</strong>: pACO_Asientos_Contabilidad_Introducir, pACO_Asientos_Contabilidad_Eliminar.</li>
+</ul>
+<p>Vistas de consulta:</p>
+<ul>
+<li><strong>Stock</strong>: VACO_Almacenes_Stock, VACO_Articulos_Stock, VACO_Articulos_Propiedades_Stock, VACO_Lotes_Stock, VACO_Articulos_NSeries_Stock.</li>
+<li><strong>Facturas de venta</strong>: VACO_Facturas_Venta_Totales, VACO_Facturas_Venta_Vencimientos, VACO_Facturas_Estados_Envios_Venta.</li>
+<li><strong>Facturas de compra</strong>: VACO_Facturas_Compra_Totales, VACO_Facturas_Compra_Vencimientos.</li>
+<li><strong>Facturas de deudor</strong>: VACO_Facturas_Deudor_Totales, VACO_Facturas_Deudor_Vencimientos, VACO_Facturas_Estados_Envios.</li>
+<li><strong>Facturas de acreedor</strong>: VACO_Facturas_Acreedor_Totales, VACO_Facturas_Acreedor_Vencimientos.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                    
+                  </article>
+                </div>
+              
+              
+                
+                <div class="fh-rightsidebar md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                  <div class="md-sidebar__scrollwrap">
+                    <div class="md-sidebar__inner">
+                      
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#1-descripcion-general" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Descripción general
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-alcance" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Alcance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Alcance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-circuitos-de-negocio" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.1. Circuitos de negocio
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-estados-que-conviene-conocer" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.2. Estados que conviene conocer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-consultas-preparadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.3. Consultas preparadas
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-circuito-de-ventas" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Circuito de ventas
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Circuito de ventas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-ofertas-de-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.1. Ofertas de cliente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-pedidos-de-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.2. Pedidos de cliente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-albaranes-de-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.3. Albaranes de cliente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-facturas-de-venta" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.4. Facturas de venta
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-facturas-rectificativas-de-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.5. Facturas rectificativas de cliente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-cartera-de-cobros" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.6. Cartera de cobros
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-circuito-de-compras" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Circuito de compras
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Circuito de compras">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-pedidos-de-proveedor" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.1. Pedidos de proveedor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-albaranes-de-proveedor" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.2. Albaranes de proveedor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-facturas-de-compra" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.3. Facturas de compra
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-facturas-rectificativas-de-proveedor" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.4. Facturas rectificativas de proveedor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-cartera-de-pagos" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.5. Cartera de pagos
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-facturas-de-deudor-y-de-acreedor" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Facturas de deudor y de acreedor
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-almacen-y-articulos" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Almacén y artículos
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-listas-de-precios" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Listas de precios
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-contabilidad" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Contabilidad
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-maestros" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Maestros
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-consideraciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Consideraciones
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-uso-desde-asistentes-de-ia-mcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Uso desde asistentes de IA (MCP)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Uso desde asistentes de IA (MCP)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-que-puede-hacer-el-asistente" class="md-nav__link">
+    <span class="md-ellipsis">
+      11.1. Qué puede hacer el asistente
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-seguridad" class="md-nav__link">
+    <span class="md-ellipsis">
+      11.2. Seguridad
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-arquitectura-tecnica-resumen" class="md-nav__link">
+    <span class="md-ellipsis">
+      12. Arquitectura técnica (resumen)
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                    </div>
+                  </div>
+                </div>
+              
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Volver al principio
+</button>
+        
+      </main>
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.path", "navigation.expand", "navigation.sections", "navigation.instant", "navigation.tracking", "navigation.top", "search.highlight", "search.suggest", "content.code.copy"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.13a4f30d.min.js"></script>
+      
+        <script src="../../javascripts/fh-structural/utils.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-modal.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-copy.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-popover.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-namepropagator.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/flx-navbutton.js"></script>
+      
+        <script src="../../javascripts/fh-structural/components/fh-versions.js"></script>
+      
+        <script src="../../javascripts/cultures/default_language.js"></script>
+      
+        <script src="../../javascripts/cultures/es.js"></script>
+      
+        <script src="../../javascripts/cultures/en.js"></script>
+      
+    
+    <dialog id="navigation-dialog" closedby="any">
+      <p class="input-group">
+        <label>Your flexys URL:</label>
+        <input type="text" id="navigation-dialog-flexy-url" value="https://">
+      </p>
+      <div class="button-container">
+        <button class="button" onclick="_nav(document.getElementById('navigation-dialog-flexy-url').value)">Confirm</button>
+      </div>
+    </dialog>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": false, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "zoom"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

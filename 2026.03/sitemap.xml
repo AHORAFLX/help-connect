@@ -2,61 +2,67 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>None./</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="None"/>
     </url>
     <url>
         <loc>NoneAlcance%20Funcional/AHORA%20Connect%20-%20Alcance%20Funcional/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="NoneAlcance%20Funcional/AHORA%20Connect%20-%20Alcance%20Funcional/"/>
     </url>
     <url>
         <loc>NoneAlcance%20Funcional/AHORA%20Connect%20-%20Personalizaciones/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="NoneAlcance%20Funcional/AHORA%20Connect%20-%20Personalizaciones/"/>
     </url>
     <url>
         <loc>NoneFuncionalidad/AHORA%20Connect%20-%20Compras/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="NoneFuncionalidad/AHORA%20Connect%20-%20Compras/"/>
     </url>
     <url>
         <loc>NoneFuncionalidad/AHORA%20Connect%20-%20Cumplimiento%20VeriFactu/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="NoneFuncionalidad/AHORA%20Connect%20-%20Cumplimiento%20VeriFactu/"/>
     </url>
     <url>
         <loc>NoneFuncionalidad/AHORA%20Connect%20-%20Entorno/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="NoneFuncionalidad/AHORA%20Connect%20-%20Entorno/"/>
     </url>
     <url>
+        <loc>NoneFuncionalidad/AHORA%20Connect%20-%20Funcionalidades%20disponibles/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="NoneFuncionalidad/AHORA%20Connect%20-%20Funcionalidades%20disponibles/"/>
+    </url>
+    <url>
         <loc>NoneFuncionalidad/AHORA%20Connect%20-%20Uso%20de%20la%20API/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="NoneFuncionalidad/AHORA%20Connect%20-%20Uso%20de%20la%20API/"/>
     </url>
     <url>
         <loc>NoneInstalaci%C3%B3n/AHORA%20Connect%20%20-%20Instalaci%C3%B3n/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="NoneInstalaci%C3%B3n/AHORA%20Connect%20%20-%20Instalaci%C3%B3n/"/>
     </url>
     <url>
         <loc>NoneInstalaci%C3%B3n/AHORA%20Connect%20-%20Actualizacion/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="NoneInstalaci%C3%B3n/AHORA%20Connect%20-%20Actualizacion/"/>
     </url>
     <url>
         <loc>NoneVersiones/AHORA%20Connect%20-%20Novedades/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="NoneVersiones/AHORA%20Connect%20-%20Novedades/"/>
     </url>
